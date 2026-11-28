@@ -1,0 +1,63 @@
+{
+  "title": "The Origin of Coffee & How It Came to India",
+  "narrator_image": "../assets/narrator.png",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "visual_preset": "globe_ethiopia_yemen",
+      "voice": "am_adam",
+      "speed": 0.96,
+      "label": "ETHIOPIA → YEMEN",
+      "images": [
+        "../assets/scenes/scene1_ethiopia.png",
+        "../assets/scenes/scene1_yemen_port.png"
+      ],
+      "text": "The story of coffee began in Ethiopia. From there, it traveled to Yemen, where its cultivation and the tradition of brewing coffee first flourished."
+    },
+    {
+      "id": "scene_02",
+      "visual_preset": "baba_budan_journey",
+      "voice": "bm_george",
+      "speed": 0.92,
+      "label": "1600 AD • 7 COFFEE SEEDS • CHIKKAMAGALURU",
+      "images": [
+        "../assets/scenes/scene2_baba_budan.png",
+        "../assets/scenes/scene2_planting_seeds.png"
+      ],
+      "text": "According to legend, around 1600 AD, the Sufi saint Baba Budan brought seven coffee seeds from Mocha, Yemen, to India. He planted them in the Baba Budan Giri hills of Chikkamagaluru, Karnataka."
+    },
+    {
+      "id": "scene_03",
+      "visual_preset": "coffee_plantation_stages",
+      "voice": "am_adam",
+      "speed": 0.96,
+      "label": "18TH CENTURY • INDIAN COFFEE BELT",
+      "images": [
+        "../assets/scenes/scene3_plantation_harvest.png"
+      ],
+      "text": "At first, coffee grew only in small backyard gardens. In the 18th century, British planters established commercial estates. Cultivation soon expanded beyond Karnataka, Kerala, and Tamil Nadu into Andhra Pradesh's Araku Valley, Odisha, and parts of the North-East."
+    },
+    {
+      "id": "scene_04",
+      "visual_preset": "filter_kaapi_to_cafe",
+      "voice": "am_michael",
+      "speed": 0.98,
+      "label": "FILTER KAAPI TO MODERN CAFÉ",
+      "images": [
+        "../assets/scenes/scene4_filter_kaapi.png"
+      ],
+      "text": "From South India's iconic filter kaapi and historic coffee houses to today's modern cafés, coffee has carved out a special identity in Indian culture."
+    },
+    {
+      "id": "scene_05",
+      "visual_preset": "narrator_outro",
+      "voice": "am_adam",
+      "speed": 0.96,
+      "label": "NEXT PART: TYPES OF COFFEE BEANS",
+      "images": [
+        "../assets/scenes/scene5_beans_outro.png"
+      ],
+      "text": "That was the story of coffee in India. In the next part, we'll explore the different varieties of coffee beans and what makes them unique. Goodbye!"
+    }
+  ]
+}

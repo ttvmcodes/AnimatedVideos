@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programmatic Video Engine</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #2C1A12;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    #canvas-container {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Top Location / Era Badge */
+    #scene-badge {
+      position: fixed;
+      top: 5%;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(44, 26, 18, 0.88);
+      border: 1.5px solid #D4A373;
+      color: #F5EFE6;
+      padding: 8px 20px;
+      border-radius: 999px;
+      font-size: clamp(13px, 1.8vw, 20px);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      z-index: 25;
+      opacity: 0;
+      white-space: nowrap;
+    }
+
+    /* Outro Next Part Card */
+    #outro-card {
+      position: fixed;
+      bottom: 22%;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(44, 26, 18, 0.92);
+      border: 2px solid #D4A373;
+      color: #F5EFE6;
+      padding: 16px 30px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+      z-index: 22;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    #outro-card .kicker {
+      font-size: clamp(12px, 1.4vw, 16px);
+      color: #D4A373;
+      letter-spacing: 0.14em;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    #outro-card .headline {
+      font-size: clamp(20px, 2.8vw, 34px);
+      font-weight: 800;
+      color: #F5EFE6;
+    }
+
+    /* Word-Highlighted Bottom Subtitles */
+    #subtitle-container {
+      position: fixed;
+      bottom: 7%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 90%;
+      max-width: 1100px;
+      text-align: center;
+      pointer-events: none;
+      z-index: 20;
+    }
+
+    #subtitle-box {
+      display: inline-block;
+      background: rgba(44, 26, 18, 0.82);
+      border: 1px solid rgba(212, 163, 115, 0.35);
+      padding: 10px 22px;
+      border-radius: 14px;
+      backdrop-filter: blur(4px);
+    }
+
+    .sub-word {
+      display: inline-block;
+      margin: 0 5px;
+      font-size: clamp(20px, 3.0vw, 40px);
+      font-weight: 800;
+      color: rgba(245, 239, 230, 0.78);
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+      letter-spacing: 0.01em;
+    }
+
+    .sub-word.active {
+      color: #D4A373;
+      transform: scale(1.08);
+    }
+
+    .sub-word.spoken {
+      color: #F5EFE6;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="canvas-container"></div>
+
+  <div id="scene-badge"></div>
+
+  <div id="outro-card">
+    <div class="kicker">COMING UP</div>
+    <div class="headline">NEXT PART: TYPES OF COFFEE BEANS</div>
+  </div>
+
+  <div id="subtitle-container">
+    <div id="subtitle-box"></div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>

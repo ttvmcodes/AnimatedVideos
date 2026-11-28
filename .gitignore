@@ -1,0 +1,6 @@
+node_modules/
+models/
+stories/*/output/
+__pycache__/
+*.pyc
+.DS_Store

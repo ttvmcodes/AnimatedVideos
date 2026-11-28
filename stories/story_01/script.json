@@ -1,0 +1,33 @@
+{
+  "title": "Do Not Board The 00:14",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "voice": "am_adam",
+      "speed": 1.0,
+      "visual_preset": "station_clock",
+      "text": "The platform clock struck twelve thirteen. Rain hammered the empty concrete, and the station speakers crackled with static."
+    },
+    {
+      "id": "scene_02",
+      "voice": "bm_george",
+      "speed": 0.92,
+      "visual_preset": "dark_tunnel",
+      "text": "Down the black tunnel, no headlights appeared. Only a low, metallic hum vibrated beneath my boots."
+    },
+    {
+      "id": "scene_03",
+      "voice": "am_michael",
+      "speed": 0.88,
+      "visual_preset": "phone_message",
+      "text": "Then my phone buzzed in my coat pocket. One unread message from an unknown number: Do not board the zero zero fourteen."
+    },
+    {
+      "id": "scene_04",
+      "voice": "am_adam",
+      "speed": 0.95,
+      "visual_preset": "train_arrival",
+      "text": "The tunnel lights flickered dead. As the rusted doors hissed open in front of me, every seat inside was already taken."
+    }
+  ]
+}
